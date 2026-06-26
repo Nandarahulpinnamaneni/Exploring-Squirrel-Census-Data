@@ -13,7 +13,7 @@ Prerequisites To successfully complete this project, you should be comfortable w
 
 Basic SQL commands and querying Data manipulation and aggregation in SQL Experience with importing and exploring datasets
 
-Step-by-Step Instructions
+Step-by-Step Instructions:git
 
 1. Download the Squirrel Census dataset from NYC OpenData
 2. Import the dataset into your SQL database
